@@ -5,22 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:lunch-d3@energyplanningweek.info
-DTSTAMP:20261126T164119Z
+DTSTAMP:20261203T111343Z
 DTSTART:20261203T120000Z
-DTEND:20261203T133000Z
-SUMMARY:EPW 2026: Lunch break and working lunch session: Planning for unive
- rsal access – turning national targets into a bankable last mile
+DTEND:20261203T130000Z
+SUMMARY:EPW 2026: Working lunch session: Planning for universal access – 
+ turning national targets into a bankable last mile
 LOCATION:Auditorium\, GIZ Campus Forum\, Friedrich-Ebert-Allee 32\, 53113 B
  onn\, Germany
-DESCRIPTION:Lunch from 13:00\; the working lunch session runs from 13:00 to
-  14:00. Many countries now hold a national strategy or least-cost plan for
-  universal access\, yet turning it into a financed pipeline remains diffic
- ult\, particularly in Sub-Saharan Africa. This working lunch brings govern
- ment planners\, regulators\, data and tool providers\, and financiers toge
- ther in small groups around real country cases to examine where access pla
- ns stall on the way to investment and what would move them forward.\n\nPro
- visional programme\, check for changes: https://energyplanningweek.info/#l
- unch-d3
+DESCRIPTION:Many countries now hold a national strategy or least-cost plan 
+ for universal access\, yet turning it into a financed pipeline remains dif
+ ficult\, particularly in Sub-Saharan Africa. This working lunch brings gov
+ ernment planners\, regulators\, data and tool providers\, and financiers t
+ ogether in small groups around real country cases to examine where access 
+ plans stall on the way to investment and what would move them forward.\n\n
+ Runs in parallel with the lunch break (13:00–14:30).\n\nProvisional prog
+ ramme\, check for changes: https://energyplanningweek.info/#lunch-d3
 URL:https://energyplanningweek.info/#lunch-d3
 END:VEVENT
 END:VCALENDAR
